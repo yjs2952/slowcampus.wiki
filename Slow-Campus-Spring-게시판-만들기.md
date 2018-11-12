@@ -26,6 +26,7 @@
 <packaging>war</packaging>
 '''
 
+dependency는 아래와 같이 추가한다. 
 '''
 	<dependencies>
 		<!-- Spring -->
