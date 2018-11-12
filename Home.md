@@ -6,7 +6,7 @@
 ## 목차 (Table of Contents)
 
 * [프로젝트 개요 (Overview)](#)
-* [IntelliJ 기반 Spring 기본 프로젝트 설정](#)
+* [IntelliJ 기반 Spring 기본 프로젝트 설정](#1.-IntelliJ-기반-Spring-기본-프로젝트-설정)
 * [DTO 작성](#)
 * [DAO 작성](#)
 * [Service 작성](#)
