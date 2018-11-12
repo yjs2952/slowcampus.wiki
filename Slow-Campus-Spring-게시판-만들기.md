@@ -11,3 +11,29 @@
 * [DAO 작성](#)
 * [Service 작성](#)
 * [Controller 작성](#)
+
+##프로젝트 개요
+
+##IntelliJ 기반 Spring 기본 프로젝트 설정
+* 필수 도구 : IntelliJ IDEA (Community or Ultimate Edition)
+
+###프로젝트 생성
+####Maven 프로젝트 생성
+
+####pom.xml을 통한 library 다운로드
+
+###Spring 프로젝트 기본 설정
+####package 생성
+
+####config package의 필요 Class 생성
+* **ApplicationConfig**
+ * Java Config(@Configuration) 파일이다. DAO와 Service의 패키지의 Bean들을 ComponentScan 하여, Bean으로 생성한다.
+
+* **DBConfig**
+
+* **WebInitializer**
+
+* **WebMvcContextConfiguration**
+
+
+ * 참고 : Servlet 3.0 미만에서 사용하는 web.xml과의 비교
