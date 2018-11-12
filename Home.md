@@ -7,10 +7,10 @@
 
 * [프로젝트 개요 (Overview)](#)
 * [IntelliJ 기반 Spring 기본 프로젝트 설정](1.-IntelliJ-기반-Spring-기본-프로젝트-설정)
-* [DTO 작성](#)
-* [DAO 작성](#)
-* [Service 작성](#)
-* [Controller 작성](#)
+* [DTO 작성](2.-DTO-및-Table-작성)
+* [DAO 작성](3.-DAO-작성-및-JUnit-Test)
+* [Service 작성](4.-Service-(Business-Logic---Transaction)작성)
+* [Controller 작성](5.-Controller-작성)
 
 ## 프로젝트 개요
 * 제목 : Spring 기초 게시판 만들기 프로젝트
