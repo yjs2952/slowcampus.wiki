@@ -22,9 +22,9 @@
 
 #### pom.xml을 통한 library 다운로드
 * Spring및 JSP
-'''
+```
 <packaging>war</packaging>
-'''
+```
 
 dependency는 아래와 같이 추가한다. 
 ```
@@ -124,7 +124,7 @@ dependency는 아래와 같이 추가한다.
 
 plugin은 java jdk 1.8과 tomcat plugin을 설정해준다.
 
-'''
+```
 	<build>
 		<plugins>
 			<plugin>
@@ -151,7 +151,7 @@ plugin은 java jdk 1.8과 tomcat plugin을 설정해준다.
 			</plugin>
 		</plugins>
 	</build>
-'''
+```
 
 ### Spring 프로젝트 기본 설정
 #### package 생성
