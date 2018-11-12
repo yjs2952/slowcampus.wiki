@@ -27,7 +27,7 @@
 '''
 
 dependency는 아래와 같이 추가한다. 
-'''java
+```
 	<dependencies>
 		<!-- Spring -->
 		<dependency>
@@ -120,7 +120,7 @@ dependency는 아래와 같이 추가한다.
 
 
 	</dependencies>
-'''
+```
 
 plugin은 java jdk 1.8과 tomcat plugin을 설정해준다.
 
